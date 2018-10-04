@@ -1,1 +1,1 @@
-Welcome to the Tutorial wiki!
+SUMMARY OF KNOWLEDGE
