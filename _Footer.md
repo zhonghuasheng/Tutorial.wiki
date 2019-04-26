@@ -1,1 +1,6 @@
-CONNECT ME WITH EMAIL: xiaoyong6906@126.com
+
+***
+
+### Contact Me:
+* Email: `xiaoyong6906@126.com`
+* WeChat: `chenyong_smallant`
