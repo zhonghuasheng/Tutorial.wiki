@@ -6,7 +6,7 @@ $ mkdir tmp
 $ mv docs/ examples/ host-manager/ manager/ ROOT/ ./tmp/
 ```
 
-2 修改管理端口及用于关闭服务的字符串,默认为8005,SHUTDOWN,实际中,一般也不会用这种方式来关闭tomcat,所以,可以把关闭字符串设的更长更随机一些,不过,好在最新版本tomcat默认只监听在127.0.0.1,所以对此项不必太过紧张
+2. 修改管理端口及用于关闭服务的字符串,默认为8005,SHUTDOWN,实际中,一般也不会用这种方式来关闭tomcat,所以,可以把关闭字符串设的更长更随机一些,不过,好在最新版本tomcat默认只监听在127.0.0.1,所以对此项不必太过紧张
 ```xml
 <Server port="9301" shutdown="a8HelEd45fm43LseDF">
 ```
@@ -16,7 +16,7 @@ $ mv docs/ examples/ host-manager/ manager/ ROOT/ ./tmp/
 <!-- <Connector port="8010" protocol="AJP/1.3" redirectPort="8443" />-->
 ```
 
-4 禁止tomcat目录遍历,将param-value标签中的值改为false,其实默认就是禁止的,只不过为了保险,还是需要再确认一下
+4. 禁止tomcat目录遍历,将param-value标签中的值改为false,其实默认就是禁止的,只不过为了保险,还是需要再确认一下
 ```xml
   <init-param>
     <param-name>listings</param-name>
