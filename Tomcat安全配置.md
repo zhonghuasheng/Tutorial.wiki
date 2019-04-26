@@ -22,7 +22,7 @@ $ mv docs/ examples/ host-manager/ manager/ ROOT/ ./tmp/
     <param-name>listings</param-name>
     <param-value>false</param-value>   <!-- false即表示禁止目录遍历 --> 
   </init-param>
-```xml
+```
 
 5. 隐藏服务器版本信息,为了能一定程度上防止被人用0day批量打,我们需要将tomcat的详细版本稍微隐藏下,比如,在出现403,404,500这样的状态码时,就很容易会暴露我们web服务器的详细版本,当然,你也可以直接把指定的状态码重定向到指定的页面上，在 webapps\manger 目录中创建相应的401.html、404.htm、500.htm 文件，然后在 conf/web.xml 文件的最后一行之前添加下列代码：
 
@@ -40,12 +40,14 @@ $ mv docs/ examples/ host-manager/ manager/ ROOT/ ./tmp/
   <location>/500.html</location>
 </error-page>
 ```
-```
+
+```properties
   tomcat/lib/catalina.jar中org/apache/catalina/util/ServerInfo.properties
   server.info=Microsoft-IIS/7.5 // xxx
   server.number=7.5 // xxx
   server.built=Nov 27 2017 13:05:30 UTC // xxx
 ```
+
 6. 最好把所有Host组件中的自动部署选项全部关掉(开发过程中可以开启)
 ```
 <Host name="www.sec.org" appBase="/data/javaweb/secapp" autoDeploy="false" unpackWARs="true">
