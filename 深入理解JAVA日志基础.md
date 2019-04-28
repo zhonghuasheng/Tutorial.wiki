@@ -8,7 +8,7 @@ Java使用了一种自定义的、可扩展的方法来输出日志。虽然Java
 
 #### Java日志组件
 Java日志API（rt.jar包种java.util.logging）由以下三个核心组件组成：
-
+![](https://github.com/zhonghuasheng/Tutorial/blob/master/architecture/img/java-log-architecture.png)
 * Loggers：Logger负责捕捉事件并将其发送给合适的Appender。对应Logger对象。
 * Appenders：也被称为Handlers，负责将日志事件记录到目标位置。在将日志事件输出之前，Appenders使用Layouts来对事件进行格式化处理。对应Handler对象。
 * Layouts：也被称为Formatters，它负责对日志事件中的数据进行转换和格式化。Layouts决定了数据在一条日志记录中的最终形式。对应Formatter对象。
