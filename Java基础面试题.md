@@ -8,6 +8,7 @@
         * 优点：易维护、易复用、易扩展，由于面向对象有封装、继承、多态的特性，可以设计出低耦合的系统，使系统更加灵活、更加易于维护
         * 缺点：性能比面向过程低
 
+***
 ## equals 和 == 的区别
 * 通俗点讲：
     * ==是看看左右是不是一个东西。equals是看看左右是不是长得一样。两个长得一样的人，只能说长的相同(equals)，但是不等于他们俩是一个人。
@@ -16,3 +17,20 @@
     * 2.==是指对内存地址进行比较，equals()是对字符串的内容进行比较
     * 3.==指引用是否相同，equals()指的是值是否相同
 
+***
+Integer中的-128至127被缓存起来了
+Integer a = 101;
+Integer b = 101;
+Integer c = 220;
+Integer d = 220;
+a==b(true) c==d(false)
+
+***
+在Java反射中，Class.forName和ClassLoader的区别
+
+http://note.youdao.com/noteshare?id=0c5835f70924dee9c1bebb1e14b57801
+
+***
+String x = new String("abc")创建了几个对象？
+1. 如果常量池中存在abc，那么就创建一个对象x
+2. 如果常量池中不存在abc，那么就创建一个对象x，在常量池中创建一个对象abc
