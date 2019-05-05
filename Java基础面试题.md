@@ -1,36 +1,6 @@
-## 面向对象与面向过程的区别
-* 什么是面向对象，什么是面向过程
-* 区别：
-    * 面向过程：
-        * 优点：性能比面向对象高，因为类调用时需要实例化，开销比较大，比较消耗资源（类实例化的时候都干了什么），所以在一些对性能要求高的产品上会采用面向过程编程，比如单片机、嵌入式开发、Linux\Unix等一般会采用面向过程开发。常见的面向过程开发语言有哪些？
-        * 缺点：没有面向对象易维护、易复用、易扩展
-    * 面向对象：
-        * 优点：易维护、易复用、易扩展，由于面向对象有封装、继承、多态的特性，可以设计出低耦合的系统，使系统更加灵活、更加易于维护
-        * 缺点：性能比面向过程低
+* [面向对象与面向过程的区别](https://github.com/zhonghuasheng/Tutorial/issues/30)
+* [equals 和 == 的区别](https://github.com/zhonghuasheng/Tutorial/issues/31)
+* [Integer中的-128至127被缓存起来了](https://github.com/zhonghuasheng/Tutorial/issues/32)
+* [在Java反射中，Class.forName和ClassLoader的区别](http://note.youdao.com/noteshare?id=0c5835f70924dee9c1bebb1e14b57801)
+* [String x = new String("abc")创建了几个对象？](https://github.com/zhonghuasheng/Tutorial/issues/33)
 
-***
-## equals 和 == 的区别
-* 通俗点讲：
-    * ==是看看左右是不是一个东西。equals是看看左右是不是长得一样。两个长得一样的人，只能说长的相同(equals)，但是不等于他们俩是一个人。
-* 术语来讲的区别：
-    * 1.==是判断两个变量或实例是不是指向同一个内存空间，equals是判断两个变量或实例所指向的内存空间的值是不是相同
-    * 2.==是指对内存地址进行比较，equals()是对字符串的内容进行比较
-    * 3.==指引用是否相同，equals()指的是值是否相同
-
-***
-Integer中的-128至127被缓存起来了
-Integer a = 101;
-Integer b = 101;
-Integer c = 220;
-Integer d = 220;
-a==b(true) c==d(false)
-
-***
-在Java反射中，Class.forName和ClassLoader的区别
-
-http://note.youdao.com/noteshare?id=0c5835f70924dee9c1bebb1e14b57801
-
-***
-String x = new String("abc")创建了几个对象？
-1. 如果常量池中存在abc，那么就创建一个对象x
-2. 如果常量池中不存在abc，那么就创建一个对象x，在常量池中创建一个对象abc
