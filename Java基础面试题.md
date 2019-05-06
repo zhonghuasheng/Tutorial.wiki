@@ -3,4 +3,4 @@
 * [Integer中的-128至127被缓存起来了](https://github.com/zhonghuasheng/Tutorial/issues/32)
 * [在Java反射中，Class.forName和ClassLoader的区别](http://note.youdao.com/noteshare?id=0c5835f70924dee9c1bebb1e14b57801)
 * [String x = new String("abc")创建了几个对象？](https://github.com/zhonghuasheng/Tutorial/issues/33)
-
+* [Java是值传递还是引用传递](https://github.com/zhonghuasheng/Tutorial/issues/34)
