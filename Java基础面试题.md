@@ -5,3 +5,4 @@
 * [String x = new String("abc")创建了几个对象？](https://github.com/zhonghuasheng/Tutorial/issues/33)
 * [Java是值传递还是引用传递](https://github.com/zhonghuasheng/Tutorial/issues/34)
 * [Java访问权限控制，注意protected](https://github.com/zhonghuasheng/Tutorial/issues/35)
+* [你是怎么理解线程安全的](http://note.youdao.com/noteshare?id=6f65c98d2421430a5faa8e129ee77cb7)
