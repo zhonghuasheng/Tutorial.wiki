@@ -7,3 +7,4 @@
 * [Java访问权限控制，注意protected](https://github.com/zhonghuasheng/Tutorial/issues/35)
 * [你是怎么理解线程安全的](http://note.youdao.com/noteshare?id=6f65c98d2421430a5faa8e129ee77cb7)
 * [你了解Marker Interface吗？](http://note.youdao.com/noteshare?id=3259a47f1b16c816b6c69cb413c79696)
+* [get和post的区别](https://github.com/zhonghuasheng/Tutorial/issues/43)
